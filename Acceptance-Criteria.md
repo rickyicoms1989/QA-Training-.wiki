@@ -1,4 +1,4 @@
-**## Acceptance Criteria**
+**Acceptance Criteria**
 
 "Acceptance Criteria" are the conditions that a software product must satisfy to be accepted by or useful to a user/client. Acceptance Criteria express behavior from the user's perspective, NOT the details that implement the behavior.
 
